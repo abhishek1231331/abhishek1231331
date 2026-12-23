@@ -14,8 +14,7 @@
 - ⚡ **Fun fact:** I believe consistency beats talent when talent doesn't work consistently!
 
 🎯 **Goal:** To become a skilled Software Engineer and build impactful products.
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ _.__abhishek_.___) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-kumar-338261399) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishekumar032006@gmail.com) 
+## 🌐 Socials: [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-kumar-338261399) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishekumar032006@gmail.com) 
 
 
 <!-- Snake Game Repo View -->
