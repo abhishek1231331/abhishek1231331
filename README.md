@@ -1,4 +1,4 @@
-\# 💫 Hi 👋, I'm Abhishek Kumar
+💫 Hi 👋, I'm Abhishek Kumar
 
 \*\*A passionate Full Stack Developer | C++ & DSA Enthusiast | Aspiring Software Engineer from India 🇮🇳\*\*
 
