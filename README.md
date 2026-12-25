@@ -10,7 +10,7 @@ India 🇮🇳
 
 \</div>
 
----
+
 
 ## 👨‍💻 About Me
 
@@ -123,8 +123,6 @@ India 🇮🇳
 \</a>
 
 \</div>
-
----
 
 \<div align="center">
 
