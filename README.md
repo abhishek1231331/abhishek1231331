@@ -1,135 +1,51 @@
-# 💫 Hi, I'm Abhishek Kumar 👋
+# 💫 Hi 👋, I'm Abhishek Kumar
+**A passionate Full Stack Web Developer || C++ & DSA Enthusiast || Aspiring Software Engineer from India 🇮🇳**
 
-\<div align="center">
+Email Me 👉 ✉️ **abhishekumar032006@gmail.com** For Collaboration/Projects or Anything Else.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Hi+There%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=26\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=650\&lines=Hi+There%2C+I)'m+Abhishek+%F0%9F%91%8B;C%2B%2B+%7C+DSA+Enthusiast;Full+Stack+Web+Developer;Building+My+Way+Towards+SWE+%F0%9F%9A%80" />
+- 🔭 **I'm currently working on:** Full Stack Web Development projects and improving my problem-solving skills.
+- 🌱 **I'm currently learning:** React.js, Node.js, Express.js, MongoDB and Advanced DSA in C++.
+- 👯 **I'm looking to collaborate on:** Open-source projects, full-stack web applications and DSA projects.
+- 🤔 **I'm looking for help with:** Advanced React concepts, backend development and system design.
+- 💬 **Ask me about:** C++, DSA, JavaScript, HTML, CSS and Web Development.
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun fact:** I love solving coding problems and building things that make life easier!
 
-**B.Tech CSE Student | Aspiring Software Engineer | Full Stack Developer**
+## 🔗 I am a Tech Enthusiast. 😊
 
-India 🇮🇳
+Stay updated with my coding journey, projects and development progress by connecting with me on GitHub, LinkedIn and LeetCode.
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1231331-black?logo=github&logoColor=white)](https://github.com/abhishek1231331) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek%20Kumar-blue?logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL]) [![LeetCode](https://img.shields.io/badge/LeetCode-Abhishekk2704-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/Abhishekk2704/)
 
+[![](https://visitcount.itsvg.in/api?id=abhishek1231331&icon=1&color=4)](https://visitcount.itsvg.in)
 
+<!-- Snake Game Repo View -->
 
-## 👨‍💻 About Me
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at ABES Engineering College.
-- 💻 Practicing **Data Structures & Algorithms in C++**.
-- 🌱 Currently learning **React.js and Full Stack Web Development (MERN)**.
-- 🔭 Working on improving my development skills through hands-on projects.
-- 🎯 Goal: Become a skilled Software Engineer and secure exciting internship opportunities.
-- 👯 Interested in collaborating on open-source and web development projects.
-- ⚡ Fun fact: I believe consistency beats motivation!
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=abhishek1231331&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
----
+# 💻 Tech Stack:
 
-## 🚀 What I'm Currently Working On
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-| Track        | Focus                                                       |
-| ------------ | ----------------------------------------------------------- |
-| 🧠 DSA       | C++, problem-solving patterns, LeetCode                     |
-| 🌐 Frontend  | HTML, CSS, JavaScript, React.js                             |
-| ⚙️ Backend   | Node.js, Express.js                                         |
-| 🗄️ Database | MongoDB                                                     |
-| 🎯 Career    | Projects, internships and software engineering fundamentals |
+# 📊 GitHub Stats:
 
----
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek1231331&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
+![](https://github-readme-stats.vercel.app/api?username=abhishek1231331&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=abhishek1231331&theme=dark&hide_border=false)
 
-## 🛠️ Tech Stack
+## 🌐 Socials:
 
-### Programming Languages
+[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?logo=github&logoColor=white)](https://github.com/abhishek1231331) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL]) [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhishekk2704/)
 
-\<p>
-\<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### Frontend Development
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=abhishek1231331&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-\<p>
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
-\</p>
-
-### Backend & Database
-
-\<p>
-\<img src="[https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge\&logo=express\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
-\</p>
-
-### Tools & Platforms
-
-\<p>
-\<img src="[https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-\</p>
-
----
-
-## 🧠 LeetCode
-
-\<div align="center">
-
-\<a href="[https://leetcode.com/u/Abhishekk2704/](https://leetcode.com/u/Abhishekk2704/)"> \<img src="[https://leetcard.jacoblin.cool/Abhishekk2704?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Abhishekk2704?theme=dark\&font=Fira%20Code\&ext=heatmap)" width="90%"/> \</a>
-
-**Consistency | Problem Solving | DSA in C++**
-
-\</div>
-
----
-
-## 📊 GitHub Stats
-
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api?username=abhishek1231331&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=abhishek1231331\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" width="48%"/>
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek1231331&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek1231331\&layout=compact\&theme=tokyonight\&hide_border=true)" width="48%"/>
-
-\<img src="[https://streak-stats.demolab.com?user=abhishek1231331&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=abhishek1231331\&theme=tokyonight\&hide_border=true)" width="70%"/>
-
-\</div>
-
----
-
-## 🐍 Contribution Snake
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/abhishek1231331/abhishek1231331/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/abhishek1231331/abhishek1231331/output/github-contribution-grid-snake.svg)" width="90%"/>
-
-\</div>
-
----
-
-## 🌐 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://github.com/abhishek1231331](https://github.com/abhishek1231331)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<a href="[https://leetcode.com/u/Abhishekk2704/](https://leetcode.com/u/Abhishekk2704/)">
-\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
-
-\</div>
-
-\<div align="center">
-
-### 💡 "Consistency is the key to becoming better every day."
-
-**Thanks for visiting my profile! ⭐**
-
-\<img src="[https://komarev.com/ghpvc/?username=abhishek1231331&style=for-the-badge&color=00FF9C](https://komarev.com/ghpvc/?username=abhishek1231331\&style=for-the-badge\&color=00FF9C)"/>
-
-\</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
